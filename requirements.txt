@@ -1,0 +1,17 @@
+# Python 3.13. Pinned versions are those recorded in the notebook run.
+scikit-learn==1.6.1
+lightgbm==4.6.0
+xgboost==3.4.1
+catboost==1.2.10
+shap==0.54.1
+numpy
+pandas
+scipy
+pyarrow
+xarray
+netCDF4
+shapely
+matplotlib
+seaborn
+cartopy
+joblib
