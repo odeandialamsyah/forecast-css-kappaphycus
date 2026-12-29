@@ -1,7 +1,9 @@
 # Data
 
-Data files are not tracked by Git. The processed file `dataset_marikultur_2015_2025.parquet`
-is distributed as a release asset of this repository.
+Data files are not tracked by Git. The full processed dataset
+(`dataset_marikultur_2015_2025.parquet`) is available on Google Drive:
+
+[Download the full dataset](https://drive.google.com/file/d/1KXLBS4GnfSQPvAONlmbUTOBor263nbcJ/view?usp=sharing)
 
 | Data | Source |
 | --- | --- |
